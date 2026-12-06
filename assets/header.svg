@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Sameer Patil, Software Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Sameer Patil, Software Engineer and Founder of ColdMonk Labs">
   <style>
     .name { font: 700 76px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #fafaf9; letter-spacing: -2.5px; }
     .role { font: 600 27px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #fb923c; }
@@ -26,11 +26,11 @@
   <rect width="1200" height="300" rx="22" fill="url(#grid)" mask="url(#m)"/>
   <g class="fade">
     <circle class="dot" cx="76" cy="66" r="5"/>
-    <text class="mono" x="92" y="71">PUNE, INDIA · 5 YEARS IN PRODUCTION</text>
+    <text class="mono" x="92" y="71">PUNE, INDIA · 5+ YEARS IN PRODUCTION</text>
   </g>
   <text class="name fade d1" x="68" y="158">Sameer Patil</text>
   <line class="rule" x1="72" y1="186" x2="222" y2="186"/>
-  <text class="role fade d2" x="70" y="232">Software Engineer</text>
+  <text class="role fade d2" x="70" y="232">Software Engineer · Founder, ColdMonk Labs</text>
   <text class="track fade d3" x="70" y="266">Fullstack  |  DevOps  |  Application Development  |  Data Science</text>
   <g class="fade d3" font-family="Consolas, 'SF Mono', Menlo, monospace" font-size="15">
     <rect x="874" y="62" width="258" height="176" rx="14" fill="#17171a" stroke="#26262a"/>
