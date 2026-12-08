@@ -3,12 +3,12 @@
   The contribution snake further down is drawn daily by .github/workflows/snake.yml.
 -->
 
-<a href="https://sammanikchand.github.io/Digital_Portfolio/">
+<a href="https://sameer.coldmonklabs.com/">
   <img src="assets/header.svg" alt="Sameer Patil. Software Engineer and Founder of ColdMonk Labs. Fullstack, DevOps, Application Development, Data Science." width="100%">
 </a>
 
 <p align="center">
-  <a href="https://sammanikchand.github.io/Digital_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0c0a09?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://sameer.coldmonklabs.com/"><img src="https://img.shields.io/badge/Portfolio-0c0a09?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/sameer-manik-patil/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://leetcode.com/u/SamManikchand/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
   <a href="https://www.hackerrank.com/profile/sameer_patil1"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank"></a>
@@ -38,7 +38,7 @@ I'm a software engineer in Pune with 5+ years of experience, and the founder of 
 | **The Office** | Local-first personal admin suite with an encrypted on-device vault | React 19 · FastAPI · AES-256-GCM |
 | **Moonlight NeJo** | Open-world 3D game set in a real Pune built from OpenStreetMap data | Three.js · WebGL · Electron |
 
-Langstein, The Office and Moonlight NeJo are private while in development. Screenshots and detail are on my [portfolio](https://sammanikchand.github.io/Digital_Portfolio/#products).
+Langstein, The Office and Moonlight NeJo are private while in development. Screenshots and detail are on my [portfolio](https://sameer.coldmonklabs.com/#products).
 
 ## Skills
 
@@ -137,7 +137,7 @@ Reading, writing and poetry, sketching, driving, travelling, cooking, working ou
 ---
 
 <p align="center">
-  <a href="mailto:coldmonk.dev@gmail.com">coldmonk.dev@gmail.com</a> · <a href="https://sammanikchand.github.io/Digital_Portfolio/">sammanikchand.github.io/Digital_Portfolio</a>
+  <a href="mailto:coldmonk.dev@gmail.com">coldmonk.dev@gmail.com</a> · <a href="https://sameer.coldmonklabs.com/">sameer.coldmonklabs.com</a>
 </p>
 
 <p align="center"><sub>© 2026 ColdMonk Labs™. All rights reserved.</sub></p>
