@@ -13,7 +13,7 @@
   <a href="https://leetcode.com/u/SamManikchand/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
   <a href="https://www.hackerrank.com/profile/sameer_patil1"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank"></a>
   <a href="https://x.com/philosopher4097"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-  <a href="mailto:coldmonk.dev@gmail.com"><img src="https://img.shields.io/badge/Email-ea580c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:sameer.patil@coldmonklabs.com"><img src="https://img.shields.io/badge/Email-ea580c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ## About me
@@ -137,7 +137,7 @@ Reading, writing and poetry, sketching, driving, travelling, cooking, working ou
 ---
 
 <p align="center">
-  <a href="mailto:coldmonk.dev@gmail.com">coldmonk.dev@gmail.com</a> · <a href="https://sameer.coldmonklabs.com/">sameer.coldmonklabs.com</a>
+  <a href="mailto:sameer.patil@coldmonklabs.com">sameer.patil@coldmonklabs.com</a> · <a href="https://sameer.coldmonklabs.com/">sameer.coldmonklabs.com</a>
 </p>
 
 <p align="center"><sub>© 2026 ColdMonk Labs™. All rights reserved.</sub></p>
