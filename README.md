@@ -24,7 +24,7 @@ I'm a software engineer in Pune with 5+ years of experience, and the founder of 
 
 - **Founder, ColdMonk Labs:** six products built end to end, from terminal emulators to a 3D open-world game.
 - **Open source:** Google Summer of Code 2023 contributor with 52°North.
-- **Every day:** one LeetCode problem. 844 solved, 674-day streak (December 2026).
+- **Every day:** one LeetCode problem. 840+ solved, 670+ day streak.
 - **Topper:** B.Tech in Computer Science (Data Science), CGPA 9.72, department rank #1 in all three years.
 
 ## ColdMonk Labs
@@ -64,7 +64,7 @@ Also: Helm, Robot Framework, LLMs and browser agents, SonarQube, Coverity, Black
 
 ## Coding
 
-- **LeetCode:** 844 problems solved, 674-day daily streak ([profile](https://leetcode.com/u/SamManikchand/))
+- **LeetCode:** 840+ problems solved, 670+ day daily streak ([profile](https://leetcode.com/u/SamManikchand/))
 - **HackerRank:** certified in C++, SQL, JavaScript and Problem Solving ([profile](https://www.hackerrank.com/profile/sameer_patil1))
 - **Google Summer of Code 2023:** built the Faroe UI for the Arctic Sea API framework at 52°North
 
