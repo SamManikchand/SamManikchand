@@ -35,8 +35,8 @@
   <g class="fade d3" font-family="Consolas, 'SF Mono', Menlo, monospace" font-size="15">
     <rect x="874" y="62" width="258" height="176" rx="14" fill="#17171a" stroke="#26262a"/>
     <circle cx="896" cy="84" r="4.5" fill="#3a3a40"/><circle cx="912" cy="84" r="4.5" fill="#3a3a40"/><circle cx="928" cy="84" r="4.5" fill="#3a3a40"/>
-    <text x="894" y="124" fill="#938d86">leetcode.solved</text><text x="1112" y="124" fill="#fb923c" text-anchor="end" font-weight="700">844</text>
-    <text x="894" y="154" fill="#938d86">leetcode.streak</text><text x="1112" y="154" fill="#fb923c" text-anchor="end" font-weight="700">674 d</text>
+    <text x="894" y="124" fill="#938d86">leetcode.solved</text><text x="1112" y="124" fill="#fb923c" text-anchor="end" font-weight="700">840+</text>
+    <text x="894" y="154" fill="#938d86">leetcode.streak</text><text x="1112" y="154" fill="#fb923c" text-anchor="end" font-weight="700">670+ d</text>
     <text x="894" y="184" fill="#938d86">gsoc</text><text x="1112" y="184" fill="#fafaf9" text-anchor="end">2023</text>
     <text x="894" y="214" fill="#938d86">sih</text><text x="1112" y="214" fill="#fafaf9" text-anchor="end">winner 2022</text>
   </g>
