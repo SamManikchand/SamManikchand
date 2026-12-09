@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://sameer.coldmonklabs.com/"><img src="https://img.shields.io/badge/Portfolio-0c0a09?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://coldmonklabs.com/"><img src="https://img.shields.io/badge/ColdMonk_Labs-ea580c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ColdMonk Labs"></a>
   <a href="https://www.linkedin.com/in/sameer-manik-patil/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://leetcode.com/u/SamManikchand/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
   <a href="https://www.hackerrank.com/profile/sameer_patil1"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank"></a>
@@ -20,7 +21,7 @@
 
 <img src="assets/avatar.jpg" alt="Sameer Patil" width="150" align="right">
 
-I'm a software engineer in Pune with 5+ years of experience, and the founder of **[ColdMonk Labs](https://github.com/ColdMonkLabs)**, where I design and ship my own desktop and web products.
+I'm a software engineer in Pune with 5+ years of experience, and the founder of **[ColdMonk Labs](https://coldmonklabs.com/)**, where I design and ship my own desktop and web products.
 
 - **Founder, ColdMonk Labs:** six products built end to end, from terminal emulators to a 3D open-world game.
 - **Open source:** Google Summer of Code 2023 contributor with 52°North.
@@ -28,6 +29,8 @@ I'm a software engineer in Pune with 5+ years of experience, and the founder of 
 - **Topper:** B.Tech in Computer Science (Data Science), CGPA 9.72, department rank #1 in all three years.
 
 ## ColdMonk Labs
+
+Website: **[coldmonklabs.com](https://coldmonklabs.com/)** · GitHub: **[@ColdMonkLabs](https://github.com/ColdMonkLabs)**
 
 | Product | What it is | Stack |
 |---|---|---|
@@ -137,7 +140,7 @@ Reading, writing and poetry, sketching, driving, travelling, cooking, working ou
 ---
 
 <p align="center">
-  <a href="mailto:sameer.patil@coldmonklabs.com">sameer.patil@coldmonklabs.com</a> · <a href="https://sameer.coldmonklabs.com/">sameer.coldmonklabs.com</a>
+  <a href="mailto:sameer.patil@coldmonklabs.com">sameer.patil@coldmonklabs.com</a> · <a href="https://sameer.coldmonklabs.com/">sameer.coldmonklabs.com</a> · <a href="https://coldmonklabs.com/">coldmonklabs.com</a>
 </p>
 
 <p align="center"><sub>© 2026 ColdMonk Labs™. All rights reserved.</sub></p>
